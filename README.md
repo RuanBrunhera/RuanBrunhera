@@ -3,7 +3,7 @@
 Software developer driven by **logic, performance, and data integrity**. My main focus is on the **Backend**, designing APIs and managing databases, but I also enjoy crafting the **Frontend** to bring projects to life.
 
 🔭 I’m currently working on learning new languages and refining my current stack. <br>
-👯 I’m looking to collaborate on projects that require Full Stack development or complex Backend logic.
+👯 I’m looking to collaborate on projects that require Full Stack development or complex Backend logic. <br>
 🌱 I’m currently learning **GoLang** and **TypeScript** to build even more scalable systems.
 
 ---
